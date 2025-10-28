@@ -1,0 +1,149 @@
+.container-filme {
+    display: flex;
+    flex-direction: column;
+    border: solid 2px rgb(0, 0, 0);
+    background-color: rgba(55, 55, 55, 0.559);
+    border-radius: 10px;
+    width: 400px;
+    
+    transition: transform 0.3s ease;
+     /* border: solid 2px rgb(107, 255, 1); */
+     margin: 20px;
+     
+     text-decoration: none;
+     opacity: 0.9;
+     color: aliceblue;
+
+}
+.header-filme {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+      margin: 10px;
+    
+}
+.filme-titulo{
+    display: flex;
+    flex-direction: row;
+    color: aliceblue;
+    margin-left: 22px;
+    font-size: 25px;
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.filme-comentarios{
+text-decoration: none;
+color: aliceblue;
+font-size: 20px;
+}
+.filme-subtitulo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+    margin-top: 5px;
+    align-items: center;
+
+}
+.item-opcional{
+    display: flex;
+    flex-direction: row;
+    margin-right: 20px;
+    font-size: 20px;
+    
+    justify-content: end;
+}
+.star{
+    color: yellow;
+}
+.faixa{
+    /* border: solid 2px red; */
+    border-radius: 5px;
+    background-color: rgba(72, 72, 72, 0.824);
+    margin: 5px;
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: wrap;
+     /* border: solid 2px red; */
+     height: 100%;
+     width: 100%;
+     gap: 15px;
+     
+    
+}
+.containers-catalogo{
+    padding: 50px ;
+    padding-left: 20px;
+    
+    display: flex;
+    flex-wrap: wrap;
+    color: aliceblue;
+    justify-content: center;
+    margin-top: 80px;
+    gap: 14px;    
+    
+}
+
+.img-container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 15px;  
+
+    width: 350px;
+    height: 200px;
+    border-radius: 20px;
+    object-fit: cover;
+    
+}
+
+
+.container-filme:hover{
+    /*transform: scale(1.01);*/
+    opacity: 1;
+    cursor: pointer;
+    border-radius: 15px;
+    color: aliceblue;
+     
+}
+
+
+
+.foto {
+    display: flex;
+    flex-direction: column;
+
+    width: 370px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px 5px 0 0;
+}
+
+.introducao {
+    padding: 15px;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    line-height: 1.4;
+    flex-grow: 1;
+    /* border: solid 2px red; */
+    
+}
+
+.footer-filme {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+
+    padding: 10px 15px;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); 
+}
+
+
